@@ -1,8 +1,8 @@
 {
   "source": "https://s01.flagcounter.com/countries/5FQV/",
   "since": "2026-09-28",
-  "updatedAt": "2026-11-29T19:22:33+00:00",
-  "checkedAt": "2026-11-29T19:22:33+00:00",
+  "updatedAt": "2026-11-30T01:58:49+00:00",
+  "checkedAt": "2026-11-30T01:58:49+00:00",
   "countries": [
     {
       "code": "US",
@@ -32,21 +32,21 @@
       ]
     },
     {
+      "code": "JP",
+      "name": "Japan",
+      "visitors": 9,
+      "position": [
+        636.88,
+        97.71
+      ]
+    },
+    {
       "code": "KR",
       "name": "South Korea",
       "visitors": 9,
       "position": [
         616.26,
         97.23
-      ]
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "visitors": 8,
-      "position": [
-        636.88,
-        97.71
       ]
     },
     {
