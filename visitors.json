@@ -1,13 +1,13 @@
 {
   "source": "https://s01.flagcounter.com/countries/5FQV/",
   "since": "2026-09-28",
-  "updatedAt": "2026-12-01T21:23:44+00:00",
-  "checkedAt": "2026-12-01T21:23:44+00:00",
+  "updatedAt": "2026-12-02T17:32:07+00:00",
+  "checkedAt": "2026-12-02T17:32:07+00:00",
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "visitors": 40,
+      "visitors": 43,
       "position": [
         165.03,
         90.92
@@ -16,7 +16,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "visitors": 37,
+      "visitors": 39,
       "position": [
         567.63,
         167.27
@@ -25,7 +25,7 @@
     {
       "code": "CN",
       "name": "China",
-      "visitors": 22,
+      "visitors": 24,
       "position": [
         572.67,
         105.0
@@ -52,7 +52,7 @@
     {
       "code": "HK",
       "name": "Hong Kong",
-      "visitors": 6,
+      "visitors": 7,
       "position": [
         588.2,
         125.1
