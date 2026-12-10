@@ -1,13 +1,13 @@
 {
   "source": "https://s01.flagcounter.com/countries/5FQV/",
   "since": "2026-09-28",
-  "updatedAt": "2026-12-10T05:46:28+00:00",
-  "checkedAt": "2026-12-10T05:46:28+00:00",
+  "updatedAt": "2026-12-10T22:59:06+00:00",
+  "checkedAt": "2026-12-10T22:59:06+00:00",
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "visitors": 52,
+      "visitors": 58,
       "position": [
         165.03,
         90.92
@@ -32,21 +32,21 @@
       ]
     },
     {
+      "code": "JP",
+      "name": "Japan",
+      "visitors": 10,
+      "position": [
+        636.88,
+        97.71
+      ]
+    },
+    {
       "code": "HK",
       "name": "Hong Kong",
       "visitors": 9,
       "position": [
         588.2,
         125.1
-      ]
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "visitors": 9,
-      "position": [
-        636.88,
-        97.71
       ]
     },
     {
@@ -70,10 +70,19 @@
     {
       "code": "DE",
       "name": "Germany",
-      "visitors": 2,
+      "visitors": 4,
       "position": [
         379.36,
         68.08
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "visitors": 2,
+      "position": [
+        156.18,
+        49.35
       ]
     },
     {
@@ -104,12 +113,21 @@
       ]
     },
     {
-      "code": "CA",
-      "name": "Canada",
+      "code": "GR",
+      "name": "Greece",
       "visitors": 1,
       "position": [
-        156.18,
-        49.35
+        403.45,
+        91.01
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "visitors": 1,
+      "position": [
+        322.65,
+        40.44
       ]
     },
     {
@@ -131,12 +149,30 @@
       ]
     },
     {
+      "code": "IT",
+      "name": "Italy",
+      "visitors": 1,
+      "position": [
+        382.15,
+        80.54
+      ]
+    },
+    {
       "code": "JO",
       "name": "Jordan",
       "visitors": 1,
       "position": [
         432.75,
         108.39
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "visitors": 1,
+      "position": [
+        371.22,
+        65.16
       ]
     }
   ]
