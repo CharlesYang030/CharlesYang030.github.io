@@ -1,13 +1,13 @@
 {
   "source": "https://s01.flagcounter.com/countries/5FQV/",
   "since": "2026-09-28",
-  "updatedAt": "2026-12-12T05:56:10+00:00",
-  "checkedAt": "2026-12-12T05:56:10+00:00",
+  "updatedAt": "2026-12-13T10:01:35+00:00",
+  "checkedAt": "2026-12-13T10:01:35+00:00",
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "visitors": 58,
+      "visitors": 59,
       "position": [
         165.03,
         90.92
@@ -25,7 +25,7 @@
     {
       "code": "CN",
       "name": "China",
-      "visitors": 27,
+      "visitors": 28,
       "position": [
         572.67,
         105.0
@@ -61,7 +61,7 @@
     {
       "code": "TW",
       "name": "Taiwan",
-      "visitors": 7,
+      "visitors": 8,
       "position": [
         601.74,
         122.7
