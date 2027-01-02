@@ -1,8 +1,8 @@
 {
   "source": "https://s01.flagcounter.com/countries/5FQV/",
   "since": "2026-09-28",
-  "updatedAt": "2026-12-31T15:23:49+00:00",
-  "checkedAt": "2027-01-02T01:14:42+00:00",
+  "updatedAt": "2027-01-02T15:26:17+00:00",
+  "checkedAt": "2027-01-02T15:26:17+00:00",
   "countries": [
     {
       "code": "US",
@@ -32,21 +32,21 @@
       ]
     },
     {
+      "code": "HK",
+      "name": "Hong Kong",
+      "visitors": 13,
+      "position": [
+        588.2,
+        125.1
+      ]
+    },
+    {
       "code": "JP",
       "name": "Japan",
       "visitors": 13,
       "position": [
         636.88,
         97.71
-      ]
-    },
-    {
-      "code": "HK",
-      "name": "Hong Kong",
-      "visitors": 10,
-      "position": [
-        588.2,
-        125.1
       ]
     },
     {
